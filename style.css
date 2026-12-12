@@ -3654,3 +3654,8 @@ a:focus-visible, button:focus-visible, .gallery-item:focus-visible {
         background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.62)),url('assets/hero.jpg') center 42%/contain no-repeat #0b2f52 !important;
     }
 }
+
+
+/* Classic Rock maior apos remover Experience */
+#home .hero h3{font-size:clamp(30px,5.2vw,58px);letter-spacing:10px}
+@media (max-width:820px){#home .hero h3{letter-spacing:7px}}
