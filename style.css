@@ -3610,3 +3610,30 @@ a:focus-visible, button:focus-visible, .gallery-item:focus-visible {
     .booking-open-cta{width:100%}
     .whatsapp-float{right:14px;bottom:78px;padding:12px 15px}
 }
+
+/* Fase 3: logo no menu, prova social, FAQ e rodapé */
+.skip-link{position:absolute;left:-9999px;top:0;z-index:2000;background:var(--blue);color:#00131f;padding:12px 18px;font-weight:700;border-radius:0 0 10px 0}
+.skip-link:focus{left:0}
+#header nav{display:flex;align-items:center;justify-content:space-between;gap:24px;height:100%}
+.nav-logo{display:inline-flex;align-items:center;flex:0 0 auto}
+.nav-logo img{height:46px;width:auto;max-width:170px;object-fit:contain}
+#proof{padding:34px 0;border-top:1px solid rgba(255,255,255,.08);border-bottom:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.02)}
+.proof-label{display:block;text-align:center;color:var(--blue);font-size:12px;font-weight:700;letter-spacing:4px;margin-bottom:18px}
+.proof-list{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;justify-content:center;gap:12px 34px;color:#cfcfcf;font-family:'Bebas Neue',sans-serif;font-size:22px;letter-spacing:1.5px;text-align:center}
+.setlist-note{text-align:center;color:#d7d7d7;margin:28px auto 20px;max-width:680px;line-height:1.65}
+.setlist-cta{display:block;width:max-content;max-width:100%;margin:0 auto;text-align:center}
+.faq-list{max-width:860px;margin:0 auto;display:grid;gap:14px}
+.faq-list details{border:1px solid rgba(255,255,255,.14);border-radius:14px;background:rgba(255,255,255,.03);padding:20px 24px}
+.faq-list summary{cursor:pointer;font-weight:700;font-size:18px;color:#fff}
+.faq-list summary::marker{color:var(--blue)}
+.faq-list p{color:#d7d7d7;line-height:1.7;margin:14px 0 0}
+.faq-list a{color:var(--blue)}
+.footer-brand{font-family:'Bebas Neue',sans-serif;font-size:24px;letter-spacing:2px;color:#fff;margin-bottom:8px}
+.footer-links{margin-bottom:10px}
+.footer-links a{color:#cfcfcf;text-decoration:none}
+.footer-links a:hover{color:var(--blue)}
+@media (max-width:760px){
+    .nav-logo img{height:38px;max-width:140px}
+    .proof-list{gap:10px 20px;font-size:19px}
+    .faq-list details{padding:18px}
+}
