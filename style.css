@@ -3672,3 +3672,13 @@ a:focus-visible, button:focus-visible, .gallery-item:focus-visible {
         letter-spacing:6px;
     }
 }
+
+
+/* CLASSIC ROCK v3: espacamento normal, mais estreito que VESTTIGIO */
+#home .hero h3{white-space:nowrap;text-align:center}
+@media (min-width:821px){
+    #home .hero h3{width:auto;font-size:48px;letter-spacing:10px;text-align:center;text-align-last:center}
+}
+@media (max-width:820px){
+    #home .hero h3{font-size:clamp(24px,7.2vw,34px);letter-spacing:4px}
+}
