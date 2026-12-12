@@ -3682,3 +3682,9 @@ a:focus-visible, button:focus-visible, .gallery-item:focus-visible {
 @media (max-width:820px){
     #home .hero h3{font-size:clamp(24px,7.2vw,34px);letter-spacing:4px}
 }
+
+
+/* CLASSIC ROCK celular: largura menor que VESTTIGIO */
+@media (max-width:820px){
+    #home .hero h3{font-size:clamp(19px,5.6vw,26px);letter-spacing:2px}
+}
