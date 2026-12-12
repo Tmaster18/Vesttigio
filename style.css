@@ -3548,3 +3548,27 @@ body.menu-open {
 @media (prefers-reduced-motion:reduce) {
     #shows .show, #shows .show:hover { transition:none !important; transform:none !important; }
 }
+
+
+/* Melhorias rápidas: contraste da agenda, CTA secundário e foco visível */
+.btn.outline {
+    color: #fff;
+    border-color: rgba(255,255,255,.38);
+    background: rgba(0,0,0,.38);
+}
+.show.is-past { opacity: .8; }
+.show.is-past .date { color: #c9c9c9; }
+.show.is-past .info h3 { color: #e3e3e3; }
+.show.is-past .info p { color: #c4c4c4; }
+.show.is-past .show-status {
+    color: #d7d7d7;
+    border-color: rgba(255,255,255,.3);
+    font-size: 9px;
+}
+a:focus-visible, button:focus-visible, .gallery-item:focus-visible {
+    outline: 3px solid var(--blue);
+    outline-offset: 3px;
+}
+@media (min-width: 641px) and (max-width: 980px) {
+    .gallery-item:last-child { grid-column: span 2; }
+}
