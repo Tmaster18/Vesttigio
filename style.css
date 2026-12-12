@@ -3637,3 +3637,13 @@ a:focus-visible, button:focus-visible, .gallery-item:focus-visible {
     .proof-list{gap:10px 20px;font-size:19px}
     .faq-list details{padding:18px}
 }
+
+/* Home no celular: mostrar a silhueta inteira, sem cortar as laterais */
+@media (max-width:820px){
+    #home{
+        background-color:#0b2f52;
+        background-size:100% 100%,contain;
+        background-repeat:no-repeat,no-repeat;
+        background-position:center,center 42%;
+    }
+}
